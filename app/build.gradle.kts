@@ -3,21 +3,23 @@ plugins {
 }
 
 android {
-    namespace = "com.example.praktick6"
+    namespace = "com.example.pr_6"
     compileSdk {
-        version = release(36) {
-            minorApiLevel = 1
-        }
+        version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.praktick6"
-        minSdk = 36
-        targetSdk = 36
+        applicationId = "com.example.pr_6"
+        minSdk = 24
+        targetSdk = 37
         versionCode = 1
         versionName = "1.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildFeatures {
+        viewBinding = true
     }
 
     buildTypes {
