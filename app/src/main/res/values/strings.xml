@@ -1,3 +1,25 @@
 <resources>
-    <string name="app_name">praktick6</string>
+    <string name="app_name">Площадь фигуры</string>
+    <string name="title">Расчёт площади фигуры</string>
+    <string name="label_side_a">Сторона a</string>
+    <string name="label_side_b">Сторона b</string>
+    <string name="hint_side_a">Введите сторону a</string>
+    <string name="hint_side_b">Введите сторону b</string>
+    <string name="cb_triangle">Треугольник</string>
+    <string name="kind_rect">Фигура: прямоугольник</string>
+    <string name="kind_triangle">Фигура: треугольник</string>
+    <string name="btn_calc">Рассчитать</string>
+    <string name="btn_next">Далее</string>
+    <string name="btn_back">Назад</string>
+    <string name="result_fmt">Площадь: %1$.2f кв. ед.</string>
+    <string name="figure_fmt">Фигура: %1$s</string>
+    <string name="area_fmt">Площадь: %1$.2f</string>
+    <string name="error_empty">Заполните оба поля</string>
+    <string name="error_not_number">Введено не число</string>
+    <string name="error_range">Стороны должны быть больше 0</string>
+    <string name="desc_shape">Иллюстрация фигуры</string>
+    <string name="desc_result">Значок результата</string>
+
+    <string name="label_rect_name">Прямоугольник</string>
+    <string name="label_triangle_name">Треугольник</string>
 </resources>
