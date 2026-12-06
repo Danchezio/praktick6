@@ -1,3 +1,35 @@
 <resources>
-    <string name="app_name">praktick6</string>
+    <string name="app_name">Practice6</string>
+
+    <string name="title_main">Площадь фигуры</string>
+    <string name="title_second">Результат расчёта</string>
+
+    <string name="label_length">Длина:</string>
+    <string name="label_width">Ширина:</string>
+    <string name="label_base">Основание:</string>
+    <string name="label_height">Высота:</string>
+
+    <string name="hint_a">Введите A</string>
+    <string name="hint_b">Введите B</string>
+
+    <string name="checkbox_triangle">Треугольник</string>
+
+    <string name="button_calculate">Рассчитать</string>
+    <string name="button_next">Далее</string>
+    <string name="button_back">Назад</string>
+
+    <string name="result_empty">Площадь: —</string>
+    <string name="result_format">Площадь: %1$.2f</string>
+    <string name="figure_format">Фигура: %1$s</string>
+    <string name="area_format">Площадь: %1$.2f</string>
+
+    <string name="figure_default">Фигура:</string>
+    <string name="area_default">Площадь:</string>
+    <string name="figure_description">Изображение геометрической фигуры</string>
+
+    <string name="figure_triangle">Треугольник</string>
+    <string name="figure_rectangle">Прямоугольник</string>
+
+    <string name="error_input">Введите положительные числа</string>
+    <string name="error_calculate">Сначала рассчитайте площадь</string>
 </resources>
