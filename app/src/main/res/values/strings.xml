@@ -1,3 +1,9 @@
 <resources>
-    <string name="app_name">praktick6</string>
+    <string name="app_name">Калькулятор чаевых</string>
+    <string name="hint_bill">Сумма чека</string>
+    <string name="hint_percent">Процент чаевых</string>
+    <string name="round_up">Округлить итог вверх</string>
+    <string name="calc">Рассчитать</string>
+    <string name="next">Далее</string>
+    <string name="back">Назад</string>
 </resources>
