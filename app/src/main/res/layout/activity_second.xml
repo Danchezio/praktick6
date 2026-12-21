@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootSecond"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background"
+    android:padding="@dimen/padding_screen">
+
+    <!-- Заголовок второго экрана -->
+    <TextView
+        android:id="@+id/tvTitleSecond"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/title_second"
+        android:textColor="@color/text_primary"
+        android:textSize="@dimen/text_title"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="@dimen/padding_inner"/>
+
+    <!-- Значок результата, scaleType по варианту = centerCrop -->
+    <ImageView
+        android:id="@+id/ivResultIcon"
+        android:layout_width="@dimen/img_size"
+        android:layout_height="@dimen/img_size"
+        android:layout_gravity="center"
+        android:src="@drawable/baseline_local_gas_station_24"
+        android:scaleType="centerCrop"
+        android:contentDescription="@string/img_desc_second"
+        android:layout_marginBottom="@dimen/padding_inner"/>
+
+    <!-- Литры (приняты с первого экрана) -->
+    <TextView
+        android:id="@+id/tvLiters"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/text_primary"
+        android:textSize="@dimen/text_body"
+        android:gravity="center"
+        android:layout_marginBottom="@dimen/padding_inner"/>
+
+    <!-- Стоимость -->
+    <TextView
+        android:id="@+id/tvCost"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/accent"
+        android:textSize="@dimen/text_title"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="@dimen/padding_inner"/>
+
+    <!-- Пустой блок-растягиватель: прижимает кнопки к низу -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <!-- Кнопки: Назад (finish) и Подтвердить (setResult) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp"
+            android:text="@string/btn_back"/>
+
+        <Button
+            android:id="@+id/btnConfirm"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="4dp"
+            android:text="@string/btn_confirm"/>
+    </LinearLayout>
+</LinearLayout>

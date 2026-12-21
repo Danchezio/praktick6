@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="liters">
+        <item quantity="one">%d литр</item>
+        <item quantity="few">%d литра</item>
+        <item quantity="many">%d литров</item>
+        <item quantity="other">%d литра</item>
+    </plurals>
+    <plurals name="rubles">
+        <item quantity="one">%d рубль</item>
+        <item quantity="few">%d рубля</item>
+        <item quantity="many">%d рублей</item>
+        <item quantity="other">%d рубля</item>
+    </plurals>
+</resources>

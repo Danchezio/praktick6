@@ -1,19 +1,104 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/main"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootLayout"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".MainActivity">
+    android:orientation="vertical"
+    android:background="@color/background"
+    android:padding="@dimen/padding_screen"
+    android:fitsSystemWindows="true">
 
+    <!-- Заголовок экрана -->
     <TextView
-        android:layout_width="wrap_content"
+        android:id="@+id/tvTitle"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Hello World!"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        android:text="@string/title_main"
+        android:textColor="@color/text_primary"
+        android:textSize="@dimen/text_title"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="@dimen/padding_inner"/>
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+    <!-- Форма: занимает всё свободное место сверху (вес = 1) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <!-- Иллюстрация (векторная), scaleType по варианту = fitStart -->
+        <ImageView
+            android:id="@+id/ivIllustration"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/img_size"
+            android:src="@drawable/baseline_directions_car_24"
+            android:scaleType="fitStart"
+            android:contentDescription="@string/img_desc_main"
+            android:layout_marginBottom="@dimen/padding_inner"/>
+
+        <!-- Поле: расстояние -->
+        <EditText
+            android:id="@+id/etDistance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:hint="@string/hint_distance"
+            android:inputType="numberDecimal"
+            android:layout_marginBottom="@dimen/padding_inner"/>
+
+        <!-- Поле: расход -->
+        <EditText
+            android:id="@+id/etConsumption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:hint="@string/hint_consumption"
+            android:inputType="numberDecimal"
+            android:layout_marginBottom="@dimen/padding_inner"/>
+
+        <!-- Поле: цена литра -->
+        <EditText
+            android:id="@+id/etPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:hint="@string/hint_price"
+            android:inputType="numberDecimal"
+            android:layout_marginBottom="@dimen/padding_inner"/>
+
+        <!-- Сюда выводится результат расчёта -->
+        <TextView
+            android:id="@+id/tvResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/result_empty"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_body"
+            android:gravity="center"
+            android:padding="@dimen/padding_inner"/>
+    </LinearLayout>
+
+    <!-- Кнопки внизу: делят ширину поровну (по weight) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnCalculate"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp"
+            android:text="@string/btn_calculate"/>
+
+        <Button
+            android:id="@+id/btnNext"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="4dp"
+            android:text="@string/btn_next"/>
+    </LinearLayout>
+</LinearLayout>

@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "praktick6"
+rootProject.name = "TripCalculator"
 include(":app")
  
