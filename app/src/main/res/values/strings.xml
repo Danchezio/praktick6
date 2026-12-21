@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Затраты на поездку</string>
+
+    <!-- Заголовки экранов -->
+    <string name="title_main">Расчёт затрат на поездку</string>
+    <string name="title_second">Результат расчёта</string>
+
+    <!-- Подсказки в полях ввода -->
+    <string name="hint_distance">Расстояние (км)</string>
+    <string name="hint_consumption">Расход (л/100 км)</string>
+    <string name="hint_price">Цена за литр (₽)</string>
+
+    <!-- Тексты кнопок -->
+    <string name="btn_calculate">Рассчитать</string>
+    <string name="btn_next">Далее</string>
+    <string name="btn_back">Назад</string>
+    <string name="btn_confirm">Подтвердить</string>
+
+    <!-- Результаты -->
+    <string name="result_liters">Потратите: %1$s</string>
+    <string name="result_cost">Стоимость: %1$s</string>
+    <string name="result_empty">Введите данные и нажмите «Рассчитать»</string>
+    <string name="answer_text">Расход подтверждён</string>
+
+    <!-- Ошибки -->
+    <string name="err_distance">Расстояние должно быть больше 0</string>
+    <string name="err_consumption">Расход должен быть больше 0</string>
+    <string name="err_price">Цена должна быть больше 0</string>
+    <string name="err_empty_fields">Заполните все поля</string>
+    <string name="err_not_calculated">Сначала нажмите «Рассчитать»</string>
+
+    <!-- Описания картинок (доступность) -->
+    <string name="img_desc_main">Иллюстрация автомобиля</string>
+    <string name="img_desc_second">Иконка результата</string>
+</resources>
