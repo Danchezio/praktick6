@@ -22,6 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "praktick6"
+rootProject.name = "PR_Morozov"
 include(":app")
- 

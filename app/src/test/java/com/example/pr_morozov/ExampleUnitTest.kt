@@ -1,4 +1,4 @@
-package com.example.praktick6
+package com.example.pr_morozov
 
 import org.junit.Test
 
