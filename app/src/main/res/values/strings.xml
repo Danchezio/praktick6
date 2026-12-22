@@ -1,3 +1,24 @@
 <resources>
-    <string name="app_name">praktick6</string>
+    <string name="app_name">Счётчик кликов</string>
+    <string name="screen1_title">Счётчик кликов</string>
+    <string name="btn_plus">+</string>
+    <string name="btn_minus">−</string>
+    <string name="btn_reset">Сброс</string>
+    <string name="btn_finish">Завершить</string>
+    <string name="btn_next">Далее</string>
+    <string name="result_format">Итог: %1$d кликов</string>
+    <string name="counter_format">Кликов: %1$d</string>
+    <string name="badge_text">Счётчик</string>
+    <string name="switch_label">Показывать подсказку</string>
+    <string name="hint_on">Подсказка: нажимайте «+» или «−»</string>
+    <string name="hint_off">Подсказка скрыта</string>
+    <string name="error_negative">Значение не может быть меньше 0</string>
+    <string name="answer_received">Экран 2 подтвердил: %1$d</string>
+    <string name="answer_none">Ответ не получен</string>
+    <string name="screen2_title">Итог</string>
+    <string name="total_format">Итоговое значение: %1$d</string>
+    <string name="btn_confirm">Подтвердить</string>
+    <string name="btn_back">Назад</string>
+    <string name="cd_image_main">Иллюстрация счётчика</string>
+    <string name="cd_image_result">Значок результата</string>
 </resources>
